@@ -1,7 +1,7 @@
 {
   "qq_number": "2137056781",
   "group_number": "1075250753",
-  "updated_at": "2026-04-23T15:52:38.999580",
+  "updated_at": "2026-06-02T08:22:12+00:00",
   "skins": [
     {
       "name": "babyの啵啵兔",
@@ -14,6 +14,12 @@
       "file": "babyの春日小方键闷闷音.bdi",
       "thumb": "babyの春日小方键闷闷音.bdi_py_26_light_thumb.png",
       "full": "babyの春日小方键闷闷音.bdi_py_26_light.png"
+    },
+    {
+      "name": "babyの美食Kitty",
+      "file": "babyの美食Kitty.bdi",
+      "thumb": "babyの美食Kitty.bdi_py_26_light_thumb.png",
+      "full": "babyの美食Kitty.bdi_py_26_light_thumb.png"
     }
   ]
 }
